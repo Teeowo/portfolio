@@ -7,13 +7,12 @@ layout: default
         <p class="eyebrow">Calgary, AB, Canada &nbsp;·&nbsp; Available now for on-site &amp; hybrid roles</p>
         <h1 class="name">Tosin<br>Owobo</h1>
         <p class="role">Systems Administrator — <span class="accent-word">Azure, Microsoft&nbsp;365 &amp; the things I&nbsp;build</span></p>
-        <p class="lede">10+ years in IT, most recently administering production Azure environments across 10+ regulated client tenants at Arborsys Group, with identity and access at the core.</p>
+        <p class="lede">Over ten years in IT, most recently administering production Azure environments for regulated client tenants at Arborsys Group, with identity and access at the core.</p>
         <div class="cta-row">
-          <a class="btn primary" href="#projects">↓ See projects</a>
-          <a class="btn" href="mailto:owobotosin@yahoo.com">✉ Email me</a>
-          <a class="btn" href="https://www.linkedin.com/in/owobo-tosin/" target="_blank" rel="noopener">↗ LinkedIn</a>
-          <a class="btn" href="https://github.com/Teeowo" target="_blank" rel="noopener">↗ GitHub</a>
+          <a class="btn primary" href="#projects">See projects</a>
+          <a class="btn" href="mailto:owobotosin@yahoo.com">Email me</a>
         </div>
+        <p class="hero-links">Also on <a href="https://www.linkedin.com/in/owobo-tosin/" target="_blank" rel="noopener">LinkedIn</a> and <a href="https://github.com/Teeowo" target="_blank" rel="noopener">GitHub</a></p>
       </div>
       <div class="tfcard">
         <div class="tfhead">
@@ -26,7 +25,7 @@ layout: default
           <div class="row"><span class="k">JobTitle</span><span class="v">: Systems Administrator</span></div>
           <div class="row"><span class="k">OfficeLocation</span><span class="v">: Calgary, AB</span></div>
           <div class="row"><span class="k">SideProjects</span><span class="v">: 4 featured below</span></div>
-          <div class="row"><span class="k">Availability</span><span class="v" style="color:var(--status)">: Immediate</span></div>
+          <div class="row"><span class="k">Availability</span><span class="v ok">: Immediate</span></div>
           <div class="cm">&#35; Entra ID · Terraform · AKS · Python · TypeScript</div>
         </div>
       </div>
@@ -42,26 +41,28 @@ layout: default
         <h3>Cloud, DevOps &amp; tech content</h3>
         <div class="proj-grid">
 
-          <article class="proj">
-            <div class="proj-top"><h4>TechWithTosin</h4><span class="badge live">On YouTube</span></div>
-            <p>Short animated explainers that make cloud and DevOps concepts click, including an incident series that walks through real Azure misconfigurations and why they fail.</p>
+          <article class="proj feature">
             <a class="proj-video" href="https://youtu.be/r275jehCmbQ" target="_blank" rel="noopener">
               <img src="https://i.ytimg.com/vi/r275jehCmbQ/hqdefault.jpg" alt="Video thumbnail: The Azure Storage Firewall Rule That Did Nothing" loading="lazy" width="480" height="360">
-              <span class="proj-video-cap"><span class="play">▶</span> Incident 003: the Azure Storage firewall rule that did nothing (IP rule vs virtual network rule)</span>
+              <span class="proj-video-cap">{% include icon.html name="play" %} Incident 003: the Azure Storage firewall rule that did nothing (IP rule vs virtual network rule)</span>
             </a>
+            <div class="proj-body">
+            <div class="proj-top"><h4>TechWithTosin</h4><span class="badge">On YouTube</span></div>
+            <p>Short animated explainers that make cloud and DevOps concepts click, including an incident series that walks through real Azure misconfigurations and why they fail.</p>
             <ul>
               <li>Kubernetes rolling updates, explained with narration and captions</li>
               <li>An AZ-104 (Azure Administrator) series in the works</li>
             </ul>
             <div class="tag-row"><span class="tag">Azure</span><span class="tag">Kubernetes</span><span class="tag">AZ-104</span><span class="tag">Motion graphics</span></div>
             <div class="proj-links">
-              <a class="btn small" href="https://youtu.be/r275jehCmbQ" target="_blank" rel="noopener">▶ Watch episode</a>
-              <a class="btn small" href="https://www.youtube.com/@techwithtosin" target="_blank" rel="noopener">↗ @techwithtosin</a>
+              <a class="btn small" href="https://youtu.be/r275jehCmbQ" target="_blank" rel="noopener">{% include icon.html name="play" %} Watch episode</a>
+              <a class="btn small" href="https://www.youtube.com/@techwithtosin" target="_blank" rel="noopener">@techwithtosin {% include icon.html name="external" %}</a>
+            </div>
             </div>
           </article>
 
           <article class="proj">
-            <div class="proj-top"><h4>DevSim: DevOps Incident Simulator</h4><span class="badge working">v0.1</span></div>
+            <div class="proj-top"><h4>DevSim: DevOps Incident Simulator</h4><span class="badge">v0.1</span></div>
             <p>A local-first training simulator where you work real incidents and change requests using real git and Terraform against simulated Azure, AWS, GCP and Kubernetes.</p>
             <ul>
               <li>Scenario engine with gates that check your fix, not just your answer</li>
@@ -69,11 +70,11 @@ layout: default
               <li>Python engine with a React front end, packaged with Docker</li>
             </ul>
             <div class="tag-row"><span class="tag">Python</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Terraform</span><span class="tag">Docker</span></div>
-            <div class="proj-links"><a class="btn small" href="mailto:owobotosin@yahoo.com?subject=DevSim%20walkthrough">✉ Request a walkthrough</a></div>
+            <div class="proj-links"><a class="btn small" href="mailto:owobotosin@yahoo.com?subject=DevSim%20walkthrough">Request a walkthrough</a></div>
           </article>
 
           <article class="proj">
-            <div class="proj-top"><h4>Azure ↔ GCP Paved Road</h4><span class="badge">Practice build</span></div>
+            <div class="proj-top"><h4>Azure / GCP Paved Road</h4><span class="badge">Practice build</span></div>
             <p>The same microservice platform built twice, on AKS and on GKE, with one shared Helm chart and reusable pipelines.</p>
             <ul>
               <li>AKS + ACR + Entra OIDC alongside GKE + Artifact Registry + Workload Identity Federation</li>
@@ -81,7 +82,7 @@ layout: default
               <li>Health, readiness and metrics probes; dev/staging/prod values</li>
             </ul>
             <div class="tag-row"><span class="tag">Terraform</span><span class="tag">Helm</span><span class="tag">AKS</span><span class="tag">GKE</span><span class="tag">GitHub Actions</span></div>
-            <div class="proj-links"><a class="btn small" href="https://github.com/Teeowo/boutique-microservices-project" target="_blank" rel="noopener">↗ View code</a></div>
+            <div class="proj-links"><a class="btn small" href="https://github.com/Teeowo/boutique-microservices-project" target="_blank" rel="noopener">View code {% include icon.html name="external" %}</a></div>
           </article>
 
         </div>
@@ -100,7 +101,7 @@ layout: default
               <li>Shipped in versioned releases (v0.7) with a public changelog</li>
             </ul>
             <div class="tag-row"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Supabase</span><span class="tag">Postgres</span><span class="tag">Vercel</span></div>
-            <div class="proj-links"><a class="btn small" href="https://scoreline.tosinowobo.com" target="_blank" rel="noopener">↗ Open app</a></div>
+            <div class="proj-links"><a class="btn small" href="https://scoreline.tosinowobo.com" target="_blank" rel="noopener">Open app {% include icon.html name="external" %}</a></div>
           </article>
 
         </div>
@@ -205,10 +206,10 @@ layout: default
 
   <section id="skills">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">04</span><h2 class="sec-title">Skills &amp; Tooling</h2></div>
+      <div class="sec-head"><span class="sec-num">04</span><h2 class="sec-title">Skills &amp; tooling</h2></div>
       <div class="skill-groups">
         <div class="skill-group">
-          <h3>Identity &amp; Access</h3>
+          <h3>Identity &amp; access</h3>
           <div class="chip-row"><span class="chip">Microsoft Entra ID</span><span class="chip">Active Directory</span><span class="chip">RBAC</span><span class="chip">PIM</span><span class="chip">Key Vault</span><span class="chip">SAML</span><span class="chip">OAuth</span></div>
         </div>
         <div class="skill-group">
@@ -216,23 +217,23 @@ layout: default
           <div class="chip-row"><span class="chip">E3 / E5 licensing</span><span class="chip">User provisioning</span><span class="chip">Group &amp; access admin</span><span class="chip">M365 support</span></div>
         </div>
         <div class="skill-group">
-          <h3>Endpoint Management</h3>
+          <h3>Endpoint management</h3>
           <div class="chip-row"><span class="chip">Microsoft Intune</span><span class="chip">Windows Autopilot</span><span class="chip">Win32 / EXE / MSI packaging</span><span class="chip">MDM</span></div>
         </div>
         <div class="skill-group">
-          <h3>Azure Administration</h3>
+          <h3>Azure administration</h3>
           <div class="chip-row"><span class="chip">Subscriptions</span><span class="chip">Resource groups</span><span class="chip">Management groups</span><span class="chip">Azure Policy</span><span class="chip">VMs</span><span class="chip">Storage</span><span class="chip">App Services</span></div>
         </div>
         <div class="skill-group">
-          <h3>Automation &amp; Scripting</h3>
+          <h3>Automation &amp; scripting</h3>
           <div class="chip-row"><span class="chip">PowerShell</span><span class="chip">Python</span><span class="chip">Bash</span><span class="chip">ARM Templates</span><span class="chip">Terraform</span><span class="chip">Bicep</span></div>
         </div>
         <div class="skill-group">
-          <h3>Monitoring &amp; Security</h3>
+          <h3>Monitoring &amp; security</h3>
           <div class="chip-row"><span class="chip">Azure Monitor</span><span class="chip">Log Analytics</span><span class="chip">Application Insights</span><span class="chip">Microsoft Sentinel</span><span class="chip">KQL</span></div>
         </div>
         <div class="skill-group">
-          <h3>IT Support &amp; Operations</h3>
+          <h3>IT support &amp; operations</h3>
           <div class="chip-row"><span class="chip">Tier 1–2 support</span><span class="chip">On-call support</span><span class="chip">Incident response</span><span class="chip">RCA</span><span class="chip">Knowledge base authoring</span></div>
         </div>
         <div class="skill-group">
@@ -240,11 +241,11 @@ layout: default
           <div class="chip-row"><span class="chip">VNets / subnets</span><span class="chip">Private endpoints</span><span class="chip">Azure Firewall</span><span class="chip">WAF</span><span class="chip">VPN / site connectivity</span></div>
         </div>
         <div class="skill-group minor">
-          <h3>CI/CD &amp; Containers</h3>
+          <h3>CI/CD &amp; containers</h3>
           <div class="chip-row"><span class="chip">Azure DevOps Pipelines</span><span class="chip">GitHub Actions</span><span class="chip">AKS</span><span class="chip">Docker</span><span class="chip">Helm</span></div>
         </div>
         <div class="skill-group minor">
-          <h3>Governance &amp; Cost</h3>
+          <h3>Governance &amp; cost</h3>
           <div class="chip-row"><span class="chip">Resource tagging</span><span class="chip">Reserved instances</span><span class="chip">Right-sizing</span><span class="chip">Compliance baselines</span></div>
         </div>
       </div>
@@ -252,10 +253,10 @@ layout: default
       <div class="certs">
         <h3>Certifications</h3>
         <div class="cert-row">
-          <span class="cert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>Azure Administrator Associate</span>
-          <span class="cert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>Azure Data Engineer Associate</span>
-          <span class="cert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>CompTIA Security+</span>
-          <span class="cert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>PCEP-30-02 Python Programmer</span>
+          <span class="cert">{% include icon.html name="check" %}Azure Administrator Associate</span>
+          <span class="cert">{% include icon.html name="check" %}Azure Data Engineer Associate</span>
+          <span class="cert">{% include icon.html name="check" %}CompTIA Security+</span>
+          <span class="cert">{% include icon.html name="check" %}PCEP-30-02 Python Programmer</span>
         </div>
       </div>
 
@@ -272,7 +273,7 @@ layout: default
           <div><span class="k">linkedin</span>&nbsp;&nbsp;&nbsp;: <span class="v"><a href="https://www.linkedin.com/in/owobo-tosin/" target="_blank" rel="noopener">linkedin.com/in/owobo-tosin</a></span></div>
           <div><span class="k">github</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: <span class="v"><a href="https://github.com/Teeowo" target="_blank" rel="noopener">github.com/Teeowo</a></span></div>
           <div><span class="k">location</span>&nbsp;&nbsp;&nbsp;: <span class="v">Calgary, AB, Canada</span></div>
-          <div><span class="k">status</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: <span class="v" style="color:var(--status)">200 available now</span></div>
+          <div><span class="k">status</span>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: <span class="v ok">200 available now</span></div>
         </div>
       </div>
     </div>

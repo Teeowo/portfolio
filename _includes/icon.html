@@ -1,0 +1,9 @@
+{%- comment -%}One line-icon set (lucide outlines), one size and stroke. Usage: {% include icon.html name="external" %}{%- endcomment -%}
+<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+{%- if include.name == "external" -%}<path d="M7 7h10v10"/><path d="M7 17 17 7"/>
+{%- elsif include.name == "play" -%}<path d="M6 4.5v15l12-7.5z"/>
+{%- elsif include.name == "rss" -%}<path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/>
+{%- elsif include.name == "share" -%}<path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v13"/>
+{%- elsif include.name == "check" -%}<circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/>
+{%- endif -%}
+</svg>

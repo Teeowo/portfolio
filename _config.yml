@@ -16,6 +16,7 @@ exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
+  - preview.sh
 defaults:
   - scope:
       path: ""
