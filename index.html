@@ -5,11 +5,12 @@ layout: default
     <div class="wrap hero-grid">
       <div>
         <p class="eyebrow">Calgary, AB, Canada &nbsp;·&nbsp; Available now for on-site &amp; hybrid roles</p>
-        <h1 class="name">Tosin<br>Owobo</h1>
-        <p class="role">Systems Administrator — <span class="accent-word">Azure, Microsoft&nbsp;365 &amp; the things I&nbsp;build</span></p>
-        <p class="lede">Over ten years in IT, most recently administering production Azure environments for regulated client tenants at Arborsys Group, with identity and access at the core.</p>
+        <h1 class="name">Tosin Owobo</h1>
+        <p class="role">Systems Administrator — <span class="accent-word">Azure &amp; Microsoft&nbsp;365</span></p>
+        <p class="lede">I’ve spent 10+ years in IT, supporting 10+ enterprise tenants. At Arborsys Group, I managed identity and access for regulated Azure environments and automated routine operations with PowerShell.</p>
         <div class="cta-row">
-          <a class="btn primary" href="#projects">See projects</a>
+          <a class="btn primary" href="#projects">View projects</a>
+          <a class="btn" href="/assets/Tosin-Owobo-Resume.pdf" download>Download résumé</a>
           <a class="btn" href="mailto:owobotosin@yahoo.com">Email me</a>
         </div>
         <p class="hero-links">Also on <a href="https://www.linkedin.com/in/owobo-tosin/" target="_blank" rel="noopener">LinkedIn</a> and <a href="https://github.com/Teeowo" target="_blank" rel="noopener">GitHub</a></p>
@@ -32,10 +33,30 @@ layout: default
     </div>
   </section>
 
+  <section id="profile" class="profile">
+    <div class="wrap">
+      <div class="sec-head"><span class="sec-num">01</span><h2 class="sec-title">Experience at a glance</h2></div>
+      <div class="stat-row">
+        <div class="stat"><div class="num">10+</div><div class="lbl">years in IT &amp; cloud</div></div>
+        <div class="stat"><div class="num">5+</div><div class="lbl">years Azure/IAM admin</div></div>
+        <div class="stat"><div class="num">10+</div><div class="lbl">enterprise tenants supported</div></div>
+        <div class="stat"><div class="num">4</div><div class="lbl">certifications</div></div>
+      </div>
+      <div class="certs">
+        <h3>Certifications</h3>
+        <div class="cert-row">
+          <span class="cert">{% include icon.html name="check" %}Azure Administrator Associate</span>
+          <span class="cert">{% include icon.html name="check" %}Azure Data Engineer Associate</span>
+          <span class="cert">{% include icon.html name="check" %}CompTIA Security+</span>
+          <span class="cert">{% include icon.html name="check" %}PCEP-30-02 Python Programmer</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="projects">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">01</span><h2 class="sec-title">Projects</h2></div>
-      <p class="proj-intro">Things I've designed and built myself, from cloud infrastructure to full apps. Most of the code lives in private repos, so the cards describe the work and link to it wherever there's something live to see. Happy to walk through any of it.</p>
+      <div class="sec-head"><span class="sec-num">02</span><h2 class="sec-title">Featured projects</h2></div>
 
       <div class="proj-group">
         <h3>Cloud, DevOps &amp; tech content</h3>
@@ -92,33 +113,25 @@ layout: default
         <h3>Apps</h3>
         <div class="proj-grid">
 
-          <article class="proj">
+          <article class="proj feature">
+            <a class="proj-video standings" href="/assets/img/posts/scoreline-standings.png">
+              <img src="/assets/img/posts/scoreline-standings.png" width="902" height="528" loading="lazy" alt="Scoreline league standings">
+              <span class="proj-video-cap">View full standings screenshot</span>
+            </a>
+            <div class="proj-body">
             <div class="proj-top"><h4>Scoreline</h4><span class="badge live">Live</span></div>
-            <p>A league and tournament manager for a group of friends playing EA FC: play, record, compete.</p>
+            <p>I built Scoreline to run EA FC tournaments with friends. Eight players used it for our first weekend league.</p>
             <ul>
               <li>Round-robin and weekly scheduling, with fair handling for late joiners</li>
               <li>Role-based league admins on Supabase</li>
               <li>Shipped in versioned releases (v0.7) with a public changelog</li>
             </ul>
             <div class="tag-row"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Supabase</span><span class="tag">Postgres</span><span class="tag">Vercel</span></div>
-            <div class="proj-links"><a class="btn small" href="https://scoreline.tosinowobo.com" target="_blank" rel="noopener">Open app {% include icon.html name="external" %}</a></div>
+            <div class="proj-links"><a class="btn small" href="https://scoreline.tosinowobo.com" target="_blank" rel="noopener">Open app {% include icon.html name="external" %}</a><a class="btn small" href="{% post_url 2026-11-02-scoreline-first-weekend-league %}">Read the build log</a></div>
+            </div>
           </article>
 
         </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="profile" class="profile">
-    <div class="wrap">
-      <div class="sec-head"><span class="sec-num">02</span><h2 class="sec-title">Profile</h2></div>
-      <p>Systems administrator with 10+ years of IT experience across Windows, Active Directory, Microsoft 365 and Azure, from Tier 1–2 support to cloud infrastructure. At Arborsys Group (2023–2026) my focus was identity and access: Entra ID, RBAC, PIM, managed and workload identities, SAML and OAuth integrations, Key Vault, and support for production AKS workloads, with the routine parts automated in PowerShell, Python and ARM templates.</p>
-      <p>The projects above are where I go further: building infrastructure end to end, shipping apps, and putting AI to work on real operations problems.</p>
-      <div class="stat-row">
-        <div class="stat"><div class="num">10+</div><div class="lbl">years in IT &amp; cloud</div></div>
-        <div class="stat"><div class="num">5+</div><div class="lbl">years Azure/IAM admin</div></div>
-        <div class="stat"><div class="num">10+</div><div class="lbl">enterprise tenants supported</div></div>
-        <div class="stat"><div class="num">4</div><div class="lbl">certifications</div></div>
       </div>
     </div>
   </section>
@@ -135,17 +148,17 @@ layout: default
             <span class="entry-meta">Feb 2023 — Aug 2026 · New Jersey, USA</span>
           </div>
           <ul>
-            <li>Troubleshot identity and access issues affecting users onboarding applications, resolving authentication failures, authorization issues, SSO problems, certificate errors, access misconfiguration, and service identity failures as part of application support.</li>
-            <li>Troubleshot Kubernetes application and infrastructure issues involving pods, deployments, services, ingress, load balancers, PV/PVC storage, TLS certificates, secrets, DNS, networking, CPU and memory pressure, and container failures, using Kubernetes and OS-level diagnostic tooling.</li>
-            <li>Built the platform’s observability layer using Azure Monitor, Application Insights, and Log Analytics, and led incident response, root cause analysis, and post-mortem reviews, reducing MTTR and repeat outages.</li>
+            <li>Resolved sign-in, SSO, certificate and service identity failures during application onboarding.</li>
+            <li>Diagnosed production AKS failures across storage, DNS, ingress and container workloads.</li>
+            <li>Built monitoring with Azure Monitor, Application Insights and Log Analytics. Led incident reviews that reduced recovery time and repeat outages.</li>
           </ul>
           <details class="more">
             <summary><span class="closed">Show 4 more</span><span class="opened">Show less</span></summary>
             <ul>
-              <li>Administered and troubleshot Linux-based AKS production environments, using SSH and VS Code to investigate worker-node health, resource pressure, filesystem, networking, and container-runtime issues.</li>
-              <li>Utilized Terraform and ARM Templates for VNets, AKS, Storage Accounts, Key Vault, and private networking, improving deployment consistency and eliminating manual configuration errors.</li>
-              <li>Automated environment provisioning, certificate and secret changes, deployment rollbacks, container image imports, alert configuration, and repeatable operational tasks using Terraform, PowerShell, and pipeline orchestration.</li>
-              <li>Coordinated production releases and maintenance windows, performing readiness checks, deployment validation, troubleshooting, rollback and recovery actions, and post-change monitoring through environment stabilization.</li>
+              <li>Investigated Linux node health, filesystem issues and resource pressure in production AKS clusters.</li>
+              <li>Standardized deployments for virtual networks, AKS, storage and Key Vault with Terraform and ARM templates.</li>
+              <li>Automated provisioning, certificate rotation and deployment rollbacks with PowerShell and pipelines.</li>
+              <li>Coordinated production releases, readiness checks, rollback plans and post-release monitoring.</li>
             </ul>
           </details>
           <div class="tag-row"><span class="tag">Entra ID</span><span class="tag">SSO</span><span class="tag">AKS</span><span class="tag">Terraform / ARM</span><span class="tag">PowerShell</span><span class="tag">Azure Monitor</span><span class="tag">Incident response</span></div>
@@ -158,15 +171,15 @@ layout: default
             <span class="entry-meta">Jan 2022 — Jan 2023 · Calgary, Canada</span>
           </div>
           <ul>
-            <li>Managed end-to-end onboarding for new hires, creating Microsoft Entra ID accounts, assigning Microsoft 365 E3/E5 licences, configuring group memberships and resource access, and preparing users for day-one productivity.</li>
-            <li>Managed enterprise applications in Azure and supported their onboarding by configuring identity and access requirements, including Microsoft Entra ID permissions, SSO dependencies, service accounts, managed identities, certificates, and secrets.</li>
-            <li>Managed enterprise Microsoft Intune endpoint deployment, including device compliance policies, Windows Autopilot zero-touch provisioning, and staged application deployment rings.</li>
+            <li>Set up Entra ID accounts, Microsoft 365 licences and group access before new hires started.</li>
+            <li>Configured SSO, permissions and service identities for enterprise applications.</li>
+            <li>Managed Intune compliance policies, Windows Autopilot and staged application rollouts.</li>
           </ul>
           <details class="more">
             <summary><span class="closed">Show 2 more</span><span class="opened">Show less</span></summary>
             <ul>
-              <li>Supported Microsoft 365 and SharePoint Online licensing, user access, and collaboration services.</li>
-              <li>Onboarded corporate laptops into Microsoft Intune and deployed managed applications by packaging and uploading Win32, EXE, and MSI installers, and extended Intune mobile device management to company phones.</li>
+              <li>Supported Microsoft 365 and SharePoint Online licensing and access.</li>
+              <li>Packaged Windows apps for Intune and extended device management to company phones.</li>
             </ul>
           </details>
           <div class="tag-row"><span class="tag">Microsoft 365</span><span class="tag">SharePoint Online</span><span class="tag">Intune</span><span class="tag">Autopilot</span><span class="tag">Entra ID</span></div>
@@ -179,10 +192,10 @@ layout: default
             <span class="entry-meta">Jun 2021 — Dec 2021 · Calgary, Canada</span>
           </div>
           <ul>
-            <li>Managed the identity and access lifecycle, including onboarding/offboarding, account creation, group assignments, licence provisioning, and timely deprovisioning across Active Directory, Entra ID, and connected systems.</li>
-            <li>Led a team of IT support staff across daily operations, assigning tickets, mentoring junior technicians, and coordinating coverage to maintain service levels.</li>
-            <li>Provided Tier 1 and Tier 2 support for Windows, Microsoft 365, VPN, printer, and network connectivity issues; escalated complex incidents and coordinated with vendors through to resolution.</li>
-            <li>Documented recurring issues and resolutions in the internal knowledge base, reducing repeat tickets and improving resolution times.</li>
+            <li>Managed account provisioning and access removal across Active Directory and Entra ID.</li>
+            <li>Led daily support operations, assigned tickets and mentored junior technicians.</li>
+            <li>Resolved Tier 1 and 2 incidents across Windows, Microsoft 365, VPNs and networks.</li>
+            <li>Documented recurring fixes to reduce repeat tickets and speed up resolution.</li>
           </ul>
           <div class="tag-row"><span class="tag">Active Directory</span><span class="tag">Entra ID</span><span class="tag">Tier 1/2</span><span class="tag">Team lead</span></div>
         </div>
@@ -194,9 +207,9 @@ layout: default
             <span class="entry-meta">Nov 2014 — Sep 2019 · Lagos, Nigeria</span>
           </div>
           <ul>
-            <li>Managed Active Directory configuration with PowerShell, covering user setup, group policies, role assignments, and folder permission and security (RWED) access.</li>
-            <li>Performed onboarding and offboarding for new hires and departing employees using Active Directory, SAP, and internal proprietary systems.</li>
-            <li>Created knowledge base articles for recurring incidents to help the Service Desk team reach faster resolutions.</li>
+            <li>Used PowerShell to manage Active Directory accounts, group policies and folder permissions.</li>
+            <li>Handled onboarding and offboarding across Active Directory, SAP and internal systems.</li>
+            <li>Wrote troubleshooting guides for recurring service desk incidents.</li>
           </ul>
         </div>
 
@@ -250,22 +263,28 @@ layout: default
         </div>
       </div>
 
-      <div class="certs">
-        <h3>Certifications</h3>
-        <div class="cert-row">
-          <span class="cert">{% include icon.html name="check" %}Azure Administrator Associate</span>
-          <span class="cert">{% include icon.html name="check" %}Azure Data Engineer Associate</span>
-          <span class="cert">{% include icon.html name="check" %}CompTIA Security+</span>
-          <span class="cert">{% include icon.html name="check" %}PCEP-30-02 Python Programmer</span>
-        </div>
-      </div>
 
+    </div>
+  </section>
+
+  <section id="writing">
+    <div class="wrap">
+      <div class="sec-head"><span class="sec-num">05</span><h2 class="sec-title">Latest in AI Engineering</h2></div>
+      <ol class="log">
+        {% for post in site.posts limit:2 %}
+        <li class="log-item">
+          <time class="log-meta" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+          <div><h3><a href="{{ post.url }}">{{ post.title | escape }}</a></h3><p>{{ post.summary | escape }}</p></div>
+        </li>
+        {% endfor %}
+      </ol>
+      <a class="btn small" href="/ai-engineering/">All articles →</a>
     </div>
   </section>
 
   <section id="contact">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">05</span><h2 class="sec-title">Contact</h2></div>
+      <div class="sec-head"><span class="sec-num">06</span><h2 class="sec-title">Contact</h2></div>
       <div class="endpoint">
         <div class="req"><span class="verb">GET</span> /tosin-owobo/contact</div>
         <div class="res">

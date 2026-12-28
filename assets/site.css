@@ -398,3 +398,17 @@
     .log-meta{ flex-direction:row; gap:10px; }
     .post-nav{ grid-template-columns:1fr; }
   }
+
+/* Portfolio overview and project preview */
+.hero-grid h1.name{font-size:clamp(42px,5.6vw,68px);margin-bottom:16px}
+.hero-grid .cta-row .btn{padding-inline:12px}
+.profile .stat-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.profile .stat{min-width:0;border-left:2px solid var(--accent);padding-left:14px}
+.standings img{aspect-ratio:auto}
+.entry-meta{white-space:normal}
+.endpoint .res,.tfbody{overflow-wrap:anywhere}
+@media(max-width:760px){
+  .profile .stat-row{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-grid{grid-template-columns:minmax(0,1fr)}
+  .hero-grid .cta-row .btn{padding-inline:10px}
+}
